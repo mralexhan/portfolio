@@ -63,7 +63,7 @@ function ProjectDetails(){
                     projectData.links.map((link, index) => (
                         <a className ="projectExtLink" href={link.url}>
                             <img className={link.type == "external" ? "extLinkSmall" : "extLinkBig"} src={link.icon}/>
-                            <span>{link.label} <img className="extLinkIcon" src="/images/icons/external-link.png"></img></span>
+                            <span>{link.label} <img className="extLinkIcon" src="/portfolio/images/icons/external-link.png"></img></span>
                         </a>
                     ))}
 

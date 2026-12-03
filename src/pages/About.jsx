@@ -17,16 +17,16 @@ function About(){
                 <div className="contactDetails">
                     <h2>Contact Details</h2>
                     <div className="contactLinks">
-                        <a href={`mailto:${user}@${domain}`}><img className="contactIcon" src="/images/icons/gmail.png"/></a>
-                        <a href="https://www.linkedin.com/in/alexhanlink/"><img className="contactIcon" src="/images/icons/linkedin.png"/></a>
-                        <a href="https://github.com/mralexhan"><img className="contactIcon" src="/images/icons/github.png"/></a>
+                        <a href={`mailto:${user}@${domain}`}><img className="contactIcon" src="/portfolio/images/icons/gmail.png"/></a>
+                        <a href="https://www.linkedin.com/in/alexhanlink/"><img className="contactIcon" src="/portfolio/images/icons/linkedin.png"/></a>
+                        <a href="https://github.com/mralexhan"><img className="contactIcon" src="/portfolio/images/icons/github.png"/></a>
                     </div>
                 </div>
                 
                 
             </div>
             <div className="aboutRight">
-                <img src="/images/myface/myface.png"/>
+                <img src="/portfolio/images/myface/myface.png"/>
             </div>
         </div>
     )
