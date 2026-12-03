@@ -1,3 +1,17 @@
+.backButton{
+    display: none;
+    align-items: center;
+    color: black;
+
+    font-weight: bold;
+    gap: 0.4em;
+    margin: 1em 0 0 1em;
+}
+
+.backButton img{
+    width: 1em;
+}
+
 .projectDescriptionArea{
     display: flex;
     flex-direction: row;
@@ -159,6 +173,11 @@
 }
 
 @media (max-width: 1175px) {
+
+  .backButton{
+    display: flex;
+  }
+
   .projectDescriptionArea {
     flex-direction: column-reverse;
     height: auto; /* Crucial: your desktop 30em fixed height will clip stacked content */

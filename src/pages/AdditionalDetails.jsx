@@ -1,6 +1,7 @@
 import {useState} from "react";
 import {useParams} from "react-router-dom";
 import {additionals} from "../data/additionals/additionals";
+import {Link} from "react-router-dom";
 import './ProjectDetails.css';
 
 function AdditionalDetails(){
@@ -18,6 +19,7 @@ function AdditionalDetails(){
 
     return(
         <div className="projectDetails">
+            <Link to="/additionals"  className="backButton"><img src="/portfolio/images/icons/back.png"/>Back</Link>
             <div className="projectDescriptionArea">
                 <div className="projectLeft">
                     <h1>{additionalData.title}</h1>
