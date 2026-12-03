@@ -1,0 +1,24 @@
+#projects{
+    margin: 2em;
+}
+
+#projects h1{
+    margin-bottom: 1em;
+}
+
+#projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(28em, 100%), 1fr));
+  column-gap: 1em;
+  row-gap: 2em;
+}
+
+#projectsGrid > * {
+  min-width: 0;
+}
+
+@media (max-width: 1175px) {
+  #projects{
+      margin: 1em;
+  }
+}

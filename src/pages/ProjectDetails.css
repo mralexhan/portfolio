@@ -1,0 +1,222 @@
+.projectDescriptionArea{
+    display: flex;
+    flex-direction: row;
+
+    width: 100%;
+    height: 30em;
+
+    margin-bottom: 1em;
+}
+
+.projectRight, .additionalImage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+    width: 45%;
+
+    box-sizing: border-box;
+    padding: 1em;
+    margin-right: 1em;
+}
+
+.additionalImage{
+    justify-content: center;
+}
+
+.projectRight img{
+    max-width: 100%;
+    max-height: 80%;
+
+    border-style: solid;
+    border-color: black;
+    border-width: 0.5px;
+}
+
+.projectThumbnails {
+    display: flex;
+    gap: 0.5em;
+    padding-bottom: 1em;
+}
+
+.projectThumbnail {
+    flex: 0 0 7em;
+    height: 6em;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    opacity: 0.55;
+    transition: all 0.2s ease;
+    background: transparent;
+}
+
+.projectThumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    border-style: solid;
+    border-color: black;
+    border-width: 0.5px;
+}
+
+.projectThumbnail:hover {
+    opacity: 0.85;
+}
+
+.projectThumbnail.active {
+    border-color: #fff;
+    opacity: 1;
+}
+
+.projectLeft{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    gap: 1em;
+
+    width: 55%;
+
+    box-sizing: border-box;
+    padding: 1.5em 3em;
+}
+
+.projectOrganization{
+    font-weight: bold;
+}
+
+.skillArea, .projectLinkArea{
+    box-sizing: border-box;
+    padding: 0em 3em;
+    margin-bottom: 4em;
+}
+
+.skillArea h2, .projectLinkArea h2{
+    text-decoration: underline;
+    margin-bottom: 1.5em;
+}
+
+.projectSkills { display: flex; flex-wrap: wrap; gap: 0.5em; }
+
+.projectSkills{
+    display: flex;
+    flex-direction: row;
+
+    gap: 2em;
+}
+
+.skillTag{
+    background-color: #141B66;
+    color: white;
+    border-radius: 15px;
+    padding: 0.3em 2em;
+
+    font-size: 1.1em;
+}
+
+.linkContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 5em;
+}
+
+.projectExtLink{
+    display: flex;
+    flex-direction: column;
+    max-width: 20em;
+
+    align-items: center;
+    gap: 1em;
+
+    font-size: 1.1em;
+    font-weight: bold;
+    color: black;
+}
+
+.projectExtLink:hover{
+    color: #ecac2b;
+    transition-duration: 0.1s;
+}
+
+.extLinkBig{
+    max-width: 15em;
+    border-style: solid;
+    border-color: black;
+    border-width: 0.5px;
+}
+
+.extLinkSmall{
+    max-width: 5em;
+}
+
+.extLinkIcon{
+    height: 1em;
+}
+
+@media (max-width: 1175px) {
+  .projectDescriptionArea {
+    flex-direction: column-reverse;
+    height: auto; /* Crucial: your desktop 30em fixed height will clip stacked content */
+  }
+
+  .projectRight {
+    width: 100%;
+    margin-right: 0;
+    padding: 1.5em 1.25em 0.5em;
+  }
+
+  .projectRight > img {
+    max-height: 22em;
+    width: auto;
+    margin-bottom: 0.75em;
+  }
+
+  .projectThumbnails{
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .projectThumbnail {
+    flex: 0 0 6em;
+    height: 4.5em;
+  }
+
+  .projectLeft {
+    width: 100%;
+    padding: 1em 1.25em 1.5em;
+  }
+
+  .skillArea,
+  .projectLinkArea {
+    padding: 0 1.25em;
+    margin-bottom: 2.5em;
+  }
+
+  .projectSkills {
+    gap: 0.75em;
+  }
+
+  .skillTag{
+    font-size: 1em;
+  }
+
+  .linkContainer{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2em;
+  }
+
+  .projectExtLink{
+    max-width: 50em;
+    flex-direction: row;
+  }
+
+  .extLinkBig{
+    max-width: 10em;
+  }
+}

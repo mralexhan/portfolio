@@ -1,0 +1,59 @@
+.about{
+    margin: 2em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.about h1{
+    margin-bottom: 1em;
+}
+
+.aboutLeft{
+    width: 60%;
+}
+
+.aboutRight{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutRight img{
+    max-width: 80%
+}
+
+.contactDetails{
+    margin-top: 5em;
+}
+
+.contactDetails h2{
+    font-size: 1.7em;
+    margin-bottom: 1em;
+}
+
+.contactLinks{
+    display: flex;
+    flex-direction: row;
+    gap: 3em;
+}
+
+.contactIcon{
+    width: 3.5em;
+    height: 3.5em;
+}
+
+@media (max-width: 1175px) {
+    .about{
+        flex-direction: column-reverse;
+    }
+
+    .about h1{
+        margin-top: 1em;
+    }
+
+    .aboutLeft, .aboutRight{
+        width: 100%;
+    }
+}
