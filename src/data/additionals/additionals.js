@@ -13,7 +13,7 @@ export const additionals = [
   jetabroad,
   founder,
   zeroone,
-  okiolive,
-  keelung,
-  military,
+  // okiolive,
+  // keelung,
+  // military,
 ];
