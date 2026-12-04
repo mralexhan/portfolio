@@ -80,7 +80,7 @@ function About(){
 
 
                 <div className="contactDetails">
-                    <h2>Contact Details</h2>
+                    <h2>Relevant Links</h2>
                     <div className="contactLinks">
                         <a href={`mailto:${user}@${domain}`}><img className="contactIcon" src="/portfolio/images/icons/gmail.png"/></a>
                         <a href="https://www.linkedin.com/in/alexhanlink/"><img className="contactIcon" src="/portfolio/images/icons/linkedin.png"/></a>

@@ -39,9 +39,13 @@
     justify-content: center;
 }
 
+.projectRight{
+    padding: 1em;
+}
+
 .projectRight img{
-    max-width: 100%;
-    max-height: 80%;
+    max-width: 90%;
+    max-height: 75%;
 
     border-style: solid;
     border-color: black;
